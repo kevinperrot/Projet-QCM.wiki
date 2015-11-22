@@ -34,4 +34,5 @@ Les propositions de réponses à chaque question
    Au lancement de l'application, une unique page apparaît.Elle est composée de plusieurs sections :
    * Un bouton parcourrir 
 
+
 ** débogage des problèmes de dépendances possibles**
