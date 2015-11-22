@@ -30,9 +30,10 @@ Avant toute utilisation, de ce logiciel  il est important de préciser certaines
 
 Les propositions de réponses à chaque question
 
+** débogage des problèmes de dépendances possibles**
 
    Au lancement de l'application, une unique page apparaît.Elle est composée de plusieurs sections :
    * Un bouton parcourrir 
 
 
-** débogage des problèmes de dépendances possibles**
+
