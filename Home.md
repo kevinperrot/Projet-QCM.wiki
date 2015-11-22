@@ -35,11 +35,11 @@ Au lancement de l'application, une unique page apparaît. Elle est composée de 
    * Un bouton Link
    * Le logo de l'application 
 
-  ** Le Bouton parcourir**
+  **Le Bouton parcourir**
 
  Comme son nom peut l'indiquer, il permet de pouvoir charger dans l'application le sujet d'examen à traiter.
 
-  **Le bouton générer**
+ **Le bouton générer**
 
  Ce bouton nous permet uniquement après insertion d'un sujet d'examen QCM de 4 versions différentes de l'examen sans en altérer son contenu.
 
