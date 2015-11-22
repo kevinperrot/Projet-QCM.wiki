@@ -50,7 +50,7 @@ Ce bouton nous permet d'accéder au dossier contenant les 4 versions de l'examen
 
 **Le cadrant**
 
-Le cadrant est une fenetre qui nous renseigne via des messages text du succès ou de l'echec des actions effectuées. 
+Le cadrant est une fenetre qui nous renseigne via des messages text du succès ou de l'echec d'une action effectuée. 
   
 
 **3-Débogage des problèmes de dépendances possibles**
