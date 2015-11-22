@@ -21,7 +21,7 @@ Avant toute utilisation, de ce logiciel  il est important de préciser certaines
    b) Les questions dans le fichier doivent être précédées des caractères numériques ordonnés par ordre croissant.
 
    c)  Les  colonnes A et D  contiendront les numéros des questions. Tandis que 
-  Les  colonnes B  et  E  contiendront les propositions de réponses énumérées par: a,b,c ... 
+  Les  colonnes B  et  E  contiendront les propositions de réponses énumérées par: a,b,c,d (maximum 4 propositions de réponses).
 
    d) Les colonne C et F contiendront les sous partie du sujet,  les questions et les réponses.
 - Chaque sous partie du sujet d'examen (exemple Comprehension, Grammaire ...) est précédée et suivie  par au moins une ligne vide et ne doit pas précédée d'un caractère numerique.
