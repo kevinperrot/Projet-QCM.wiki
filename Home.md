@@ -8,7 +8,7 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 **2- Manuel d'installation, débogage des problèmes de dépendances possibles**
 
 
-** 3- Manuel d'utilisation**
+**3- Manuel d'utilisation**
 
   Comme défini plus haut, notre application a pour but principal de produire des versions differentes d'un sujet d'examen sous le model des Questions aux Choix Multiples (QCM).
 
