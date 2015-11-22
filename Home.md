@@ -13,7 +13,7 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 
 **2-1 Précisions  d'usage**
 
-Avant toute utilisation, de ce logiciel  il est important de préciser certains mode d'usage à respecter  afin  d' avoir une grande satisfaction :
+Avant toute utilisation, de ce logiciel  il est important de préciser certaines conditions à respecter  afin  d' avoir une grande satisfaction :
 
 
  a) Le fichier source de l'examen à traiter doit absolument être au format XLS.
