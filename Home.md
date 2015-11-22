@@ -27,7 +27,7 @@ Avant toute utilisation, de ce logiciel  il est important de préciser certaines
 - Chaque sous partie du sujet d'examen (exemple Comprehension, Grammaire ...) est précédée et suivie  par au moins une ligne vide et ne doit pas précédée d'un caractère numerique.
 - Entre une question et sa première proposition de réponse, il n' yaura pas de ligne vide tout comme entre deux propositions de réponses (exemple réponse a, réponse b,c ...)
 
-  3 Utilisation de base 
+**3-Utilisation de base **
 
 Au lancement de l'application, une unique page apparaît. Elle est composée de plusieurs sections:
    * Un bouton Parcourrir 
@@ -35,15 +35,15 @@ Au lancement de l'application, une unique page apparaît. Elle est composée de 
    * Un bouton Link
    * Le logo de l'application 
 
-  **Le Bouton parcourir**
+**Le Bouton parcourir**
 
 Comme son nom peut l'indiquer, il permet de pouvoir charger dans l'application le sujet d'examen à traiter.
 
- **Le bouton générer**
+**Le bouton générer**
 
 Ce bouton nous permet uniquement après insertion d'un sujet d'examen QCM de 4 versions différentes de l'examen sans en altérer son contenu.
 
- **Le bouton Link**
+**Le bouton Link**
 
 Ce bouton nous permet d'accéder au dossier contenant les 4 versions de l'examen  générés. 
   
