@@ -33,6 +33,7 @@ Au lancement de l'application, une unique page apparaît. Elle est composée de 
    * Un bouton Parcourrir 
    * Un bouton Générer
    * Un bouton Link
+   * Un cadrant
    * Le logo de l'application 
 
 **Le Bouton parcourir**
@@ -46,6 +47,10 @@ Ce bouton nous permet uniquement après insertion d'un sujet d'examen QCM de 4 v
 **Le bouton Link**
 
 Ce bouton nous permet d'accéder au dossier contenant les 4 versions de l'examen  générés. 
+
+**Le cadrant**
+
+Le cadrant est une fenetre qui nous renseigne via des messages text du succès ou de l'echec des actions effectuées. 
   
 
 **3-Débogage des problèmes de dépendances possibles**
