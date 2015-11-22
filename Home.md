@@ -16,14 +16,14 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 Avant toute utilisation, de ce logiciel  il est important de préciser certaines conditions à respecter  afin  d' avoir une grande satisfaction :
 
 
- a) Le fichier source de l'examen à traiter doit absolument être au format XLS.
+ a) Le fichier source de l'examen à traiter doit absolument être au format XLS organisé dans ses lignes et colonnes comme décrit ci dessous.
 
    b) Les questions dans le fichier doivent être précédées des caractères numériques ordonnés par ordre croissant.
 
    c)  Les  colonnes A et D  contiendront les numéros des questions. Tandis que 
   Les  colonnes B  et  E  contiendront les propositions de réponses énumérées par: a,b,c ... 
 
-   d) Les colonne C et F contiendront les sous partie du sujet,  les Questions et les réponses.
+   d) Les colonne C et F contiendront les sous partie du sujet,  les questions et les réponses.
 - Chaque sous partie du sujet d'examen (exemple Comprehension, Grammaire ...) est précédée et suivie  par au moins une ligne vide et ne doit pas précédée d'un caractère numerique.
 - Entre une question et sa première proposition de réponse, il n'aura pas de ligne vide tout comme entre deux propositions de réponses (exemple réponse a, réponse b,c ...)
 
