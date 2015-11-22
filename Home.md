@@ -25,7 +25,7 @@ Avant toute utilisation, de ce logiciel  il est important de préciser certaines
 
    d) Les colonne C et F contiendront les sous partie du sujet,  les questions et les réponses.
 - Chaque sous partie du sujet d'examen (exemple Comprehension, Grammaire ...) est précédée et suivie  par au moins une ligne vide et ne doit pas précédée d'un caractère numerique.
-- Entre une question et sa première proposition de réponse, il n'aura pas de ligne vide tout comme entre deux propositions de réponses (exemple réponse a, réponse b,c ...)
+- Entre une question et sa première proposition de réponse, il n' yaura pas de ligne vide tout comme entre deux propositions de réponses (exemple réponse a, réponse b,c ...)
 
 
 Les propositions de réponses à chaque question
