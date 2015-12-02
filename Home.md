@@ -60,3 +60,5 @@ Les messages indiquant un succès d’opération sont colorés en VERT, tandis q
 Cadrant 2
 Ce cadrant situé à l’extrême droite de l’interface indique la règle  de mélange des propositions de réponses  dans les fichiers résultat par rapport au fichier original. 
 ![](http://www8.0zz0.com/2015/12/02/18/135433981.png)
+
+![](http://www14.0zz0.com/2015/12/02/18/538071281.png)
