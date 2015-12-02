@@ -1,6 +1,6 @@
 **Welcome to the Projet-QCM wiki!**
 
-             ![](http://www5.0zz0.com/2015/12/02/18/682288110.png)
+          ![](http://www5.0zz0.com/2015/12/02/18/682288110.png)
 
 **1- c'est quoi QUIX-MIX ?**
 
