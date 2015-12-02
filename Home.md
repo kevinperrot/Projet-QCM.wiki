@@ -49,3 +49,8 @@ Comme son nom peut l'indiquer, il permet de pouvoir charger dans l'application l
 	
 
 Le bouton ![](http://www8.0zz0.com/2015/12/02/18/878087987.png)
+
+Ce bouton nous permet après insertion d'un sujet d'examen QCM (fichier XLS)  de générer  4 autres versions différentes dudit examen sans en altérer son contenu.
+
+Le bouton ![](http://www11.0zz0.com/2015/12/02/18/532110240.png)
+
