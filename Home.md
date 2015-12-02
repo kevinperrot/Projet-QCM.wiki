@@ -35,3 +35,13 @@ d) Les colonne C et F contiendront les sous partie du sujet, les questions et le
 ![](http://www14.0zz0.com/2015/12/02/18/210090180.png)
 
 ![](http://www3.0zz0.com/2015/12/02/18/815715664.png)
+
+3-Utilisation de base
+Au lancement de l'application, une unique page apparaît. Elle est composée de plusieurs sections:
+•	Un bouton Parcourrir
+•	Un bouton Générer
+•	Un bouton Link
+•	Un cadrant
+•	Le logo de l'application
+•	
+Le Bouton  ![](http://www5.0zz0.com/2015/12/02/18/781417956.png)
