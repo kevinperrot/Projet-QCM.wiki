@@ -53,4 +53,10 @@ Le bouton ![](http://www8.0zz0.com/2015/12/02/18/878087987.png)
 Ce bouton nous permet après insertion d'un sujet d'examen QCM (fichier XLS)  de générer  4 autres versions différentes dudit examen sans en altérer son contenu.
 
 Le bouton ![](http://www11.0zz0.com/2015/12/02/18/532110240.png)
-
+Ce bouton nous permet d'accéder au dossier (EXAMEN) contenant les 4 versions d'examen nommées Examen1, Examen2, Examen3, Examen4   générés par l’application 
+Le cadrant 1
+Le cadrant est une fenêtre qui nous renseigne via des messages texte en fond d’écran sur le bon déroulement des opérations (succès ou de échec d'une action effectuée).
+Les messages indiquant un succès d’opération sont colorés en VERT, tandis que les messages système indiquant une erreur de manipulation ou de formatage sont color2s en ROUGE
+Cadrant 2
+Ce cadrant situé à l’extrême droite de l’interface indique la règle  de mélange des propositions de réponses  dans les fichiers résultat par rapport au fichier original. 
+![](http://www8.0zz0.com/2015/12/02/18/135433981.png)
