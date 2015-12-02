@@ -31,6 +31,7 @@ Pour l’installation sous linux, c’est avec le fichier .jar que l’on obtien
 
 
 **3- Indications importantes **
+
 Avant toute utilisation, de ce logiciel il est important de préciser certaines conditions à respecter afin d’avoir une grande satisfaction :
 a) Le fichier source de l'examen à traiter doit absolument être au format XLS doit obéir à un protocole sur les  lignes et colonnes du fichier XLS comme décrit dans la suite.
 b) Les questions doivent être précédées des caractères numériques indiquant le numéro de la question.
