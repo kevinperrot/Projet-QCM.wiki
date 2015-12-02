@@ -62,3 +62,21 @@ Ce cadrant situé à l’extrême droite de l’interface indique la règle  de 
 ![](http://www8.0zz0.com/2015/12/02/18/135433981.png)
 
 ![](http://www14.0zz0.com/2015/12/02/18/538071281.png)
+
+Diagramme de cas d’utilisation
+ 
+
+
+4- Choix technologiques
+•	Java
+Comme langage de programmation nous avons utilisé le Java vu la nécessité de la portabilité de l’application qui doit être exécutable sur n’importe quel environnement. Egalement parce qu’il est possible de trouver facilement des ressources sur internet traitant de ce langage.
+
+•	Java FX
+Pour l’interface GUI, nous avons utilisé Java FX, qui est une technologie récente d’api qui étends le langage de de style CSS sur java, permettant ainsi de faire de jolie interfaces.
+
+•	  POI apache 
+C’est  un  projet open source  du groupe apache dont le but est de permettre la manipulation de la suite bureautique office de Microsoft dans des applications java mais sans utiliser office 
+
+5- Les package
+Notre projet comprend  5 packages 
+![](http://www3.0zz0.com/2015/12/02/18/603042269.png)
