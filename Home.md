@@ -33,3 +33,5 @@ d) Les colonne C et F contiendront les sous partie du sujet, les questions et le
 * Il faut se rassurer que le chaque question et ses propositions de réponses se suivent sur un maximum  de 6 lignes, dont 2 maximum pour la question.
 * Une proposition de réponse doit tenir sur sa ligne d’énumération sans passer à la ligne suivant, autrement dit la dernière ligne sera perdue.
 ![](http://www14.0zz0.com/2015/12/02/18/210090180.png)
+
+![](http://www3.0zz0.com/2015/12/02/18/815715664.png)
