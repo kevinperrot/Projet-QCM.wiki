@@ -6,7 +6,7 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 
 **2- Guide  d'installation**
 
-	**2-1 A propos du logiciel **
+**2-1 A propos du logiciel**
 
   Ce manuel décrit comment installer le logiciel  QCM-mix .Comme défini plus haut, notre application a pour but principal de produire des versions différentes d'un sujet d'examen sous le model des Questions aux Choix Multiples (QCM).
   Le software est conçu pour être portable, pour permettre une facilité d’utilisation. Ainsi donc l’utilisateur pourra s’il le désire conserver juste le qcm-mix.exe dans une clé USB et l’utiliser sur n’importe que machine Windows.  Néanmoins le software sera contenu dans fichier appelé QCM.mix.zip contenant 
@@ -52,16 +52,16 @@ Au lancement de l'application, une unique page apparaît. Elle est composée de 
 •	Un cadrant
 •	Le logo de l'application
 •	
-Le Bouton  ![](http://www5.0zz0.com/2015/12/02/18/781417956.png)
+**Le Bouton ** ![](http://www5.0zz0.com/2015/12/02/18/781417956.png)
 
 Comme son nom peut l'indiquer, il permet de pouvoir charger dans l'application le fichier sujet d’examen à dupliquer au format XLS .
 	
 
-Le bouton ![](http://www8.0zz0.com/2015/12/02/18/878087987.png)
+**Le bouton** ![](http://www8.0zz0.com/2015/12/02/18/878087987.png)
 
 Ce bouton nous permet après insertion d'un sujet d'examen QCM (fichier XLS)  de générer  4 autres versions différentes dudit examen sans en altérer son contenu.
 
-Le bouton ![](http://www11.0zz0.com/2015/12/02/18/532110240.png)
+**Le bouton** ![](http://www11.0zz0.com/2015/12/02/18/532110240.png)
 
 Ce bouton nous permet d'accéder au dossier (EXAMEN) contenant les 4 versions d'examen nommées Examen1, Examen2, Examen3, Examen4   générés par l’application 
 
