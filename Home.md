@@ -10,11 +10,11 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 
   Ce manuel décrit comment installer le logiciel  QCM-mix .Comme défini plus haut, notre application a pour but principal de produire des versions différentes d'un sujet d'examen sous le model des Questions aux Choix Multiples (QCM).
   Le software est conçu pour être portable, pour permettre une facilité d’utilisation. Ainsi donc l’utilisateur pourra s’il le désire conserver juste le qcm-mix.exe dans une clé USB et l’utiliser sur n’importe que machine Windows.  Néanmoins le software sera contenu dans fichier appelé QCM.mix.zip contenant 
--	 Readme
--	qcm-mix.jar
--	  qcm-mix.exe
+-        Readme
+-	 qcm-mix.jar
+-	 qcm-mix.exe
 
-**2-2 Avant l’installation **
+**2-2 Avant l’installation**
 
 Avant d’installer ce logiciel, il est conseillé de vérifier que votre ordinateur dispose de la configuration requise.
 ![](http://www11.0zz0.com/2015/12/02/18/910982897.png)
@@ -31,7 +31,6 @@ Pour l’installation sous linux, c’est avec le fichier .jar que l’on obtien
 
 
 **3- Indications importantes **
-
 Avant toute utilisation, de ce logiciel il est important de préciser certaines conditions à respecter afin d’avoir une grande satisfaction :
 a) Le fichier source de l'examen à traiter doit absolument être au format XLS doit obéir à un protocole sur les  lignes et colonnes du fichier XLS comme décrit dans la suite.
 b) Les questions doivent être précédées des caractères numériques indiquant le numéro de la question.
@@ -43,7 +42,7 @@ d) Les colonne C et F contiendront les sous partie du sujet, les questions et le
 
 ![](http://www3.0zz0.com/2015/12/02/18/815715664.png)
 
-3-Utilisation et tutoriel
+**3-Utilisation et tutoriel**
 
 Au lancement de l'application, une unique page apparaît. Elle est composée de plusieurs sections:
 •	Un bouton Parcourrir
