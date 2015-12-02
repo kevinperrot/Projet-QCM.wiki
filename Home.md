@@ -91,7 +91,9 @@ Pour l’interface GUI, nous avons utilisé Java FX, qui est une technologie ré
 •	 **POI apache**
 C’est  un  projet open source  du groupe apache dont le but est de permettre la manipulation de la suite bureautique office de Microsoft dans des applications java mais sans utiliser office 
 
-5-** Les package**
+
+**5-Les packages**
+
 Notre projet comprend  5 packages 
 ![](http://www3.0zz0.com/2015/12/02/18/603042269.png)
 
