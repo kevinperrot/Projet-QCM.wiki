@@ -88,7 +88,7 @@ Comme langage de programmation nous avons utilisé le Java vu la nécessité de 
 •	**Java FX**
 Pour l’interface GUI, nous avons utilisé Java FX, qui est une technologie récente d’api qui étends le langage de de style CSS sur java, permettant ainsi de faire de jolie interfaces.
 
-•	**  POI apache **
+•	 **POI apache**
 C’est  un  projet open source  du groupe apache dont le but est de permettre la manipulation de la suite bureautique office de Microsoft dans des applications java mais sans utiliser office 
 
 5-** Les package**
