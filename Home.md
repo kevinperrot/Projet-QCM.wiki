@@ -82,3 +82,5 @@ Notre projet comprend  5 packages
 ![](http://www3.0zz0.com/2015/12/02/18/603042269.png)
 
 6- Architecture globale de l’application
+
+![](http://www14.0zz0.com/2015/12/02/18/279152577.png)
