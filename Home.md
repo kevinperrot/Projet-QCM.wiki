@@ -13,4 +13,4 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 
 2-2 Avant l’installation 
 Avant d’installer ce logiciel, il est conseillé de vérifier que votre ordinateur dispose de la configuration requise.
-http://www11.0zz0.com/2015/12/02/18/910982897.png
+![](http://www11.0zz0.com/2015/12/02/18/910982897.png)
