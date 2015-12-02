@@ -82,6 +82,7 @@ Diagramme de cas d’utilisation
 
 
 **4- Choix technologiques**
+
 •	**Java**
 Comme langage de programmation nous avons utilisé le Java vu la nécessité de la portabilité de l’application qui doit être exécutable sur n’importe quel environnement. Egalement parce qu’il est possible de trouver facilement des ressources sur internet traitant de ce langage.
 
