@@ -14,3 +14,21 @@ Quix-mix est un software qui permet de créer des versions différentes d'un suj
 2-2 Avant l’installation 
 Avant d’installer ce logiciel, il est conseillé de vérifier que votre ordinateur dispose de la configuration requise.
 ![](http://www11.0zz0.com/2015/12/02/18/910982897.png)
+
+
+2-3a)- Installation sur Windows
+ Pour l’installation sur Windows, après avoir décompressé le fichier qcm-mix.zip, il suffit juste de double-cliquer sur le fichier qcm-mix.exe et l’installation se fera sans aucune autre sollicitation de l’utilisateur.
+
+2-3b)- Installation sur Linux
+Pour l’installation sous linux, c’est avec le fichier .jar que l’on obtient après avoir décompressé le fichier zip.
+
+
+
+3- Indications importantes 
+Avant toute utilisation, de ce logiciel il est important de préciser certaines conditions à respecter afin d’avoir une grande satisfaction :
+a) Le fichier source de l'examen à traiter doit absolument être au format XLS doit obéir à un protocole sur les  lignes et colonnes du fichier XLS comme décrit dans la suite.
+b) Les questions doivent être précédées des caractères numériques indiquant le numéro de la question.
+c) Les colonnes A et D contiendront les numéros des questions. Tandis que Les colonnes B et E contiendront les propositions de réponses énumérées par : a, b, c, d (maximum 4 propositions de réponses).
+d) Les colonne C et F contiendront les sous partie du sujet, les questions et les réponses.
+* Il faut se rassurer que le chaque question et ses propositions de réponses se suivent sur un maximum  de 6 lignes, dont 2 maximum pour la question.
+* Une proposition de réponse doit tenir sur sa ligne d’énumération sans passer à la ligne suivant, autrement dit la dernière ligne sera perdue.
