@@ -1,5 +1,7 @@
 **Welcome to the Projet-QCM wiki!**
 
+![](http://www5.0zz0.com/2015/12/02/18/682288110.png)
+
 **1- c'est quoi QUIX-MIX ?**
 
 Quix-mix est un software qui permet de créer des versions différentes d'un sujet d'examen structuré sur la forme des Questions à choix multiples(QCM). Cela garantie la probabilité  que deux candidat voisins en salle d'examen n' aient pas le même sujet d'examen avec la meme organisation.
