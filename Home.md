@@ -45,3 +45,7 @@ Au lancement de l'application, une unique page apparaît. Elle est composée de 
 •	Le logo de l'application
 •	
 Le Bouton  ![](http://www5.0zz0.com/2015/12/02/18/781417956.png)
+Comme son nom peut l'indiquer, il permet de pouvoir charger dans l'application le fichier sujet d’examen à dupliquer au format XLS .
+	
+
+Le bouton ![](http://www8.0zz0.com/2015/12/02/18/878087987.png)
