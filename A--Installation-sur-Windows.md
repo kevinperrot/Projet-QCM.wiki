@@ -1,0 +1,1 @@
+Pour l’installation sur Windows, après avoir décompressé le fichier qcm-mix.zip, il suffit juste de double-cliquer sur le fichier qcm-mix.exe et l’installation se fera sans aucune autre sollicitation de l’utilisateur.
